@@ -8,4 +8,5 @@
 4. When finished installing, eject the Micro-SD Card from your computer and insert into Raspberry Pi 4
 5. Boot and setup
 6. When setup is complete, follow [this guide](https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line)
-7. After completing the guide, run ```ip link set wlan0 up```.  .   **replace wlan0 with wlp3s0 if applicable**
+7. After completing the guide, run ```ip link set wlan0 up```.
+- **replace wlan0 with wlp3s0 if applicable**
