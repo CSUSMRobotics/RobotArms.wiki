@@ -2,7 +2,7 @@
 2. Plug in Micro-SD Card into computer the Imager is installed on.
 3. Select Raspberry Pi 4
 
-    3a. Select to install Ubuntu 20.04: 
+    3a. Select to install Ubuntu 20.04 server: 
     - **THIS MUST BE UBUNTU 20.04.**
 
     3b. Click for it to install to the Micro-SD Card and install.
@@ -11,3 +11,4 @@
 6. When setup is complete, follow [this guide](https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line)
 7. After completing the guide, run ```ip link set wlan0 up```.
     - **replace wlan0 with wlp3s0 if applicable**
+8. when completed. run sudo apt-get install ubuntu-desktop
