@@ -3,7 +3,7 @@
 3. Select Raspberry Pi 4
 
     3a. Select to install Ubuntu 20.04: 
-        - **THIS MUST BE UBUNTU 20.04.**
+    - **THIS MUST BE UBUNTU 20.04.**
 
     3b. Click for it to install to the Micro-SD Card and install.
 4. When finished installing, eject the Micro-SD Card from your computer and insert into Raspberry Pi 4
