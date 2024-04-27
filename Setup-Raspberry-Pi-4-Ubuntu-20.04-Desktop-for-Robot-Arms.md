@@ -11,4 +11,4 @@
 6. When setup is complete, follow [this guide](https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line)
 7. After completing the guide, run ```ip link set wlan0 up```.
     - **replace wlan0 with wlp3s0 if applicable**
-8. when completed. run sudo apt-get install ubuntu-desktop
+8. When completed and connected to Wi-Fi. run sudo apt-get install ubuntu-desktop
